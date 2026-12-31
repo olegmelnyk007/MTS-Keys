@@ -1,3 +1,3 @@
-# MTS Keys
+# MTS LLC
 
-A responsive one-page website starter for an automotive locksmith business.
+A responsive website starter for an automotive locksmith business.
